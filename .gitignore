@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+**/.env
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Caches
+*.cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+__pypackages__/
+
+# Django/Flask (if used)
+*.sqlite3
+db.sqlite3
+instance/
+*.db
+
+# Environment/config files
+.env.local
+.env.*.local
